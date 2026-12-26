@@ -2931,7 +2931,7 @@ static bool8 ShredSplit_Init(struct Task *task)
 
     task->tDelayTimer = 0;
     task->tExtent = 0;
-    task->tDelay = 7;
+    task->tDelay = 2;
 
     EnableInterrupts(INTR_FLAG_HBLANK);
 
@@ -3051,7 +3051,6 @@ static bool8 ShredSplit_Main(struct Task *task)
 
 static bool8 ShredSplit_End(struct Task *task)
 {
-    DmaStop(0);
     FadeScreenBlack();
     DestroyTask(FindTaskIdByFunc(Task_ShredSplit));
     return FALSE;

@@ -1625,6 +1625,30 @@ const u16 gTilesetPalettes_UnionRoom[][16] =
 
 const u32 gTilesetTiles_UnionRoom[] = INCGFX_U32("data/tilesets/secondary/union_room/tiles.png", ".4bpp.fastSmol");
 
+
+const u32 gTilesetTiles_Alnico[] = INCGFX_U32("data/tilesets/secondary/alnico/tiles.png", ".4bpp.fastSmol", "-num_tiles 159 -Wnum_tiles");
+
+const u16 gTilesetPalettes_Alnico[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/alnico/palettes/15.pal", ".gbapal"),
+};
+
+
 #else
 
 const u32 gTilesetTiles_Building_Frlg[] = INCGFX_U32("data/tilesets/primary/building_frlg/tiles.png", ".4bpp.smol");
